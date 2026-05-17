@@ -1,0 +1,48 @@
+# -------------------------------------------------------------------------
+# Flutter / Dart Generated Files
+# -------------------------------------------------------------------------
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Symbolication logging
+util/error_symbols/
+
+# -------------------------------------------------------------------------
+# Android Specific Generated Files
+# -------------------------------------------------------------------------
+android/**/.gradle
+android/local.properties
+android/generated_gradle_plugins.txt
+android/app/src/main/res/values/strings.xml
+
+# Output APKs/App Bundles are already covered by build/, 
+# but adding specific native block escapes just in case
+*.apk
+*.ap_
+*.aab
+
+# -------------------------------------------------------------------------
+# IDEs and Tools Configurations
+# -------------------------------------------------------------------------
+# VS Code
+.vscode/
+!.vscode/extensions.json
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Mac OS specific
+.DS_Store
+
+# -------------------------------------------------------------------------
+# Local Environment / Secrets
+# -------------------------------------------------------------------------
+.env
